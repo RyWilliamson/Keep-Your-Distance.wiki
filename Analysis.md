@@ -1,1 +1,5 @@
 - [[Mindmap|Mindmap]]
+- User research
+  - [[User Personas|User-Personas]]
+  - [[User Stories|User-Stories]]
+  - [[User Scenarios|User-Scenarios]]
