@@ -30,3 +30,7 @@ Some kind of company setting and log times for health and safety.
 
 Hope is that this is  more reliable than phone contact tracing
 Also cheap and accessible vs mobile phones.
+
+I can have my Github public or private Jeremy is fine with either.
+
+Online articles or videos are allowed as references - just ensure that the majority of my references are academic papers.
