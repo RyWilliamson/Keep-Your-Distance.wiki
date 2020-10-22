@@ -36,3 +36,6 @@ Myra is 82 years young and doesn't know how to use technology. She is quite conc
 ### Jacob
 
 Jacob is a computing science teacher at a secondary school. He also has a class he takes for PSE (personal social education). He wishes to impress upon his students the importance of social distancing, and as a computing teacher wants to use technology to do this.
+
+### Amit
+Amit works in the University of Glasgow microelectronics lab. The university wish to have the lab back up and running however the employees are concerned about safety and distancing. All employees have been given a device to track these interactions.
