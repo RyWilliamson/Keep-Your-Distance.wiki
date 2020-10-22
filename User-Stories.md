@@ -23,3 +23,7 @@ As Myra, I want to be able to easily operate and understand this device, so that
 ### Jacob
 
 As Jacob, I want to be able to display the device interaction, so that I can educate students on proper distancing.
+
+### Amit
+
+As Amit, I want to be able to safely complete my work and be aware of risks, so that I can stay safe at work.
