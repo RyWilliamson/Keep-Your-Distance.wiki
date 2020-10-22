@@ -103,3 +103,19 @@ Teach students about the dangers of not following social distancing
 3. He then holds another device and moves towards the placed device
 4. As he approaches the devices sound the alert, he stays in position until he becomes "infected" - when his infection probability reaches a reasonable high amount in the demo.
     1. Question: Would there be a way to directly stream this data from the device rather than Jacob having to set up his own way of measuring this?
+
+### Amit
+
+Work safely and know that the workplace is staying safe overall. This scenario would most likely come under "could have" in MOSCOW.
+
+1. First the microelectronics lab sets up the devices so that they link to their "organisation"
+    1. Comment: Probably done using the companion app
+    2. Comment: This could be a time-consuming process but setting up a batch process for this seems out of scope for this dissertation.
+2. Amit wears the device issued by their workplace during their shift.
+3. During work the device functions as normal warning people of being too close.
+4. If Amit is involved in an interaction the device will log this and send it to the organisation.
+    1. Question: Privacy and ethics concerns?
+    2. Idea: Only send data to the workplace if the interaction is with another workplace configured device.
+5. This allows the organisation to follow good health and safety guidelines and visually present employees with interactions weekly, monthly etc.
+    1. Comment: Giving Amit and other employees confidence that their workplace is being as safe as possible.
+    2. Comment: Or allowing management to see that there are issues with distancing within the workplace.
