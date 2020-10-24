@@ -1,5 +1,6 @@
 * [[Home|]]
 * [[Minutes|Meeting-Minutes]]
+* [[Paper Summaries| Paper-Summaries]]
 * [[Analysis Notes|Analysis]]
 * [[Design Notes|Design]]
 * [[Implementation Notes|Implementation]]
