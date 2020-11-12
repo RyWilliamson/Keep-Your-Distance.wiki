@@ -1,0 +1,5 @@
+[[https://github.com/RyWilliamson/Keep-Your-Distance/blob/master/images/experimental_setup.jpg|alt=experiment setup]]
+[[https://github.com/RyWilliamson/Keep-Your-Distance/blob/master/images/pre_scan.jpg|alt=app before scan]]
+[[https://github.com/RyWilliamson/Keep-Your-Distance/blob/master/images/post_scan.jpg|alt=app after scan]]
+[[https://github.com/RyWilliamson/Keep-Your-Distance/blob/master/images/on_connect.jpg|alt=logs for connection made]]
+[[https://github.com/RyWilliamson/Keep-Your-Distance/blob/master/images/on_disconnect.jpg|alt=logs for disconnecting]]
