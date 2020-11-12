@@ -1,0 +1,21 @@
+- Faking an ESP32 device
+    - Realistically doesn't have any negative consequences - just "avoiding" the person who is faking
+    - Not really a way to prevent this - any Bluetooth device can use whichever device names and characteristics that they want.
+        - Perhaps a way to prevent using connection to companion app and an internet connection but seems out of scope for the project - (Maybe add in would like to do in MOSCOW?)
+- High power fake data transmitter
+    - Similar to above but with a larger power source, this would interfere with signals from real esp32 devices.
+    - Could prevent potential real interactions from being detected and stopped. 
+    Would consume more battery through the constant scan results.
+    - However, this seems like a rather exceptional case - not cheap to acquire and still little motivation to do so.
+    - Can't think of any way of preventing this - just a side effect of using Bluetooth.
+- Tracking an esp32 device through Bluetooth
+    - Will try to mitigate by using the BLE functionality to frequently change device address.
+    - This could be a real danger, and there is unfortunately real world motivations for some to do this - however this risk exists within existing contact tracing applications (Table 4 in [https://ieeexplore.ieee.org/document/9144194](https://ieeexplore.ieee.org/document/9144194))
+- Someone else managing to pair companion app to device
+    - This would allow someone other than the user to control the device configuration and receive interaction information from the device.
+    - However, this "attack" is not feasible as the connection to the phone will be done via Bluetooth so they would need to constantly be in close proximity to the device, meaning they need to be close to the user.
+    - There is also little motivation for this type of "attack"
+- Device abuse in business scenario
+    - Similar to faking an esp32 device, but you are also faking an organisation code - this would obfuscate the real data that the company is receiving and make the analysis less useful.
+        - Could also be done using "real devices" by disgruntled employees etc.
+    - For the scope of this project it would have to be accepted that this can be controlled for within an organisation using policies etc.
