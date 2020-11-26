@@ -1,0 +1,2 @@
+[[https://github.com/RyWilliamson/Keep-Your-Distance/blob/master/images/experiment_high.jpg|alt=high view of automated experiment]]
+[[https://github.com/RyWilliamson/Keep-Your-Distance/blob/master/images/experiment_low.jpg|alt=low view of automated experiment]]
