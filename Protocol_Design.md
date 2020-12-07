@@ -1,4 +1,9 @@
+Heartbeat Service and Configuration Service both can act as connection points to the device, main initial connection should be done through heartbeat service on the connection characteristic
+
 - Heartbeat Service
+    - Connection Characteristic - Used as an initial connection point, auto connect can be setup from here on
+        - **Phone Initiates, Device Responds**
+        - Properties: Read
     - Ping Characteristic - Checks to see if Esp32 is still alive - also let's the esp32 know the device is still listening.
         - **Phone Initiates, Device Responds**
         - If not connected the phone will try to connect to the last connected esp32 mac address
@@ -11,7 +16,7 @@
     - RSSI Characteristic - Sends RSSI value when device scans another esp32 device.
         - **Device Initiates, Phone Responds**
         - If phone not connected or no response, will queue this interaction in an internal buffer (maybe display queue size on screen?)
-        - Properties: Read
+        - Properties: Read, Notify, Indicate
 - Device Advertising Service
     - Advertisement Characteristic - Just the characteristic and service than the esp32 can use to scan for each other.
         - **No initiation or response, just concurrent advertising and scanning**
