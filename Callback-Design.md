@@ -17,6 +17,7 @@ All global callbacks will call the fragment callback function at the end of exec
 
 ### Info Page  
 - onDisconnectedPeripheral - Switch to device connection page
+- onCharacteristicUpdate - Update info with new totals
 
 ### Graph Page  
 - onConnectedPeripheral - Change icon in top right to connected
