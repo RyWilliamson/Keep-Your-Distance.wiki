@@ -38,3 +38,5 @@ Heartbeat Service and Configuration Service both can act as connection points to
         - **Phone Initiates, Device Responds**
         - Part of a pre-set environment configuration
         - Properties: Read, Write
+
+[[https://github.com/RyWilliamson/Keep-Your-Distance/blob/master/images/protocol_design.png|alt=Protocl Design Architecture Diagram]]
