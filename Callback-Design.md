@@ -11,7 +11,7 @@ All global callbacks will call the fragment callback function at the end of exec
 ### Connect Page  
 - onDiscoveredPeripheral - Add to spinner
 - onScanFailed - Report nothing found / scan failed
-- onConnectedPeripheral - Switch to device info view
+- onConnectedPeripheral - Switch to device info view, add Device to database if not exists
 - onConnectionFailed - Report connection failed error
 - onDisconnectedPeripheral - Not too sure yet what exactly needs to happen here. Exists to cover edge cases of a disconnection in the case of not all services being discovered.
 
