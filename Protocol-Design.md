@@ -1,3 +1,14 @@
+[[https://github.com/RyWilliamson/Keep-Your-Distance/blob/master/images/protocol_design.png|alt=Protocl Design Architecture Diagram]]
+
+### RSSI Packet Diagram
+[[https://github.com/RyWilliamson/Keep-Your-Distance/blob/master/images/rssi_packet.png|alt=RSSI Packet Diagram]]
+
+### Bulk RSSI Packet Diagram
+[[https://github.com/RyWilliamson/Keep-Your-Distance/blob/master/images/bulk_packet.png|alt=Bulk RSSI Packet Diagram]]
+
+### Config Packet Diagram
+[[https://github.com/RyWilliamson/Keep-Your-Distance/blob/master/images/config_packet.png|alt=Config Packet Diagram]]
+
 Heartbeat Service and Configuration Service both can act as connection points to the device, main initial connection should be done through heartbeat service on the connection characteristic
 
 - Heartbeat Service
@@ -53,5 +64,3 @@ Heartbeat Service and Configuration Service both can act as connection points to
         - **Device Initiates, Phone Responds**
         - Allows the app to know the device has successfully stored the new config information so the device can update the synched status for feedback to user.
         - Properties: Read, Write, Notify, Indicate
-
-[[https://github.com/RyWilliamson/Keep-Your-Distance/blob/master/images/protocol_design.png|alt=Protocl Design Architecture Diagram]]
