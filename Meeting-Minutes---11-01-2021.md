@@ -1,0 +1,6 @@
+- Jeremy happy with progress
+- Consider exponential decay averages for interactions vs sliding window
+    - Consider both for dissertation content
+- Jeremy will mail some more parts
+- Include all of my design decisions in the dissertation - good content.
+- Next meeting 18th Jan at 14:30
